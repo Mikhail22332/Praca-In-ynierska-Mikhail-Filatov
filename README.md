@@ -148,3 +148,6 @@ python generator.py catalog --products products.json --companies companies.json 
 - **Tabu Search** - Tabu search metaheuristic
 
 
+## Author
+
+Mikhail Filatov
