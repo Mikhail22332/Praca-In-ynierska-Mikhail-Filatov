@@ -15,6 +15,7 @@ void main() {
   const capsPathSmall = 'lib/python_generator/data_experiments_v2/base/catalog.json';
 
   /// Large dataset
+  /// NOTE: caps.json is tracked by Git LFS - ensure Git LFS is installed and run 'git lfs pull' to download
   const basketPathLarge = 'lib/python_generator/data_large_scale/basket_5000.json';
   const capsPathLarge = 'lib/python_generator/data_large_scale/caps.json';
 

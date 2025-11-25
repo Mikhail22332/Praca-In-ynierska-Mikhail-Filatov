@@ -102,6 +102,38 @@ pip install -r requirements.txt
 deactivate
 ```
 
+### Install Git LFS (for Large Files)
+
+Some large dataset files are stored using Git LFS (Large File Storage). You need to install Git LFS to download them.
+
+**Linux:**
+```bash
+# Using apt (Debian/Ubuntu)
+sudo apt-get install git-lfs
+
+# Using dnf (Fedora)
+sudo dnf install git-lfs
+
+# Or download from https://git-lfs.github.com/
+```
+
+**Windows:**
+- Download installer from [git-lfs.github.com](https://git-lfs.github.com/)
+- Run installer and follow instructions
+- Or use Chocolatey: `choco install git-lfs`
+
+**Initialize Git LFS:**
+```bash
+git lfs install
+```
+
+**Pull large files:**
+```bash
+git lfs pull
+```
+
+**Note:** The file `lib/python_generator/data_large_scale/caps.json` is tracked by Git LFS. Make sure Git LFS is installed and initialized before cloning the repository or pulling updates.
+
 ## Usage
 
 ### Run Algorithms
