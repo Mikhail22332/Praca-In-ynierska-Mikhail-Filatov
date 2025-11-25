@@ -1,0 +1,122 @@
+[
+  {
+    "id": "large_N100000_M2000_B1000",
+    "description": "Real-world sim: 100000 SKU, 2000 sellers (size 100-5000), mixed overlap. Basket: 1000",
+    "basket_size": 1000,
+    "products": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/products.json",
+    "companies": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/companies.json",
+    "caps": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/caps.json",
+    "basket": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/basket_1000.json",
+    "stochastic_runs": 50,
+    "deterministic_runs": 1,
+    "time_limit_ms": 180000
+  },
+  {
+    "id": "large_N100000_M2000_B2000",
+    "description": "Real-world sim: 100000 SKU, 2000 sellers (size 100-5000), mixed overlap. Basket: 2000",
+    "basket_size": 2000,
+    "products": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/products.json",
+    "companies": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/companies.json",
+    "caps": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/caps.json",
+    "basket": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/basket_2000.json",
+    "stochastic_runs": 50,
+    "deterministic_runs": 1,
+    "time_limit_ms": 180000
+  },
+  {
+    "id": "large_N100000_M2000_B3000",
+    "description": "Real-world sim: 100000 SKU, 2000 sellers (size 100-5000), mixed overlap. Basket: 3000",
+    "basket_size": 3000,
+    "products": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/products.json",
+    "companies": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/companies.json",
+    "caps": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/caps.json",
+    "basket": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/basket_3000.json",
+    "stochastic_runs": 50,
+    "deterministic_runs": 1,
+    "time_limit_ms": 180000
+  },
+  {
+    "id": "large_N100000_M2000_B4000",
+    "description": "Real-world sim: 100000 SKU, 2000 sellers (size 100-5000), mixed overlap. Basket: 4000",
+    "basket_size": 4000,
+    "products": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/products.json",
+    "companies": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/companies.json",
+    "caps": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/caps.json",
+    "basket": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/basket_4000.json",
+    "stochastic_runs": 50,
+    "deterministic_runs": 1,
+    "time_limit_ms": 180000
+  },
+  {
+    "id": "large_N100000_M2000_B5000",
+    "description": "Real-world sim: 100000 SKU, 2000 sellers (size 100-5000), mixed overlap. Basket: 5000",
+    "basket_size": 5000,
+    "products": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/products.json",
+    "companies": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/companies.json",
+    "caps": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/caps.json",
+    "basket": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/basket_5000.json",
+    "stochastic_runs": 50,
+    "deterministic_runs": 1,
+    "time_limit_ms": 180000
+  },
+  {
+    "id": "large_N100000_M2000_B6000",
+    "description": "Real-world sim: 100000 SKU, 2000 sellers (size 100-5000), mixed overlap. Basket: 6000",
+    "basket_size": 6000,
+    "products": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/products.json",
+    "companies": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/companies.json",
+    "caps": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/caps.json",
+    "basket": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/basket_6000.json",
+    "stochastic_runs": 50,
+    "deterministic_runs": 1,
+    "time_limit_ms": 180000
+  },
+  {
+    "id": "large_N100000_M2000_B7000",
+    "description": "Real-world sim: 100000 SKU, 2000 sellers (size 100-5000), mixed overlap. Basket: 7000",
+    "basket_size": 7000,
+    "products": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/products.json",
+    "companies": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/companies.json",
+    "caps": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/caps.json",
+    "basket": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/basket_7000.json",
+    "stochastic_runs": 50,
+    "deterministic_runs": 1,
+    "time_limit_ms": 180000
+  },
+  {
+    "id": "large_N100000_M2000_B8000",
+    "description": "Real-world sim: 100000 SKU, 2000 sellers (size 100-5000), mixed overlap. Basket: 8000",
+    "basket_size": 8000,
+    "products": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/products.json",
+    "companies": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/companies.json",
+    "caps": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/caps.json",
+    "basket": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/basket_8000.json",
+    "stochastic_runs": 50,
+    "deterministic_runs": 1,
+    "time_limit_ms": 180000
+  },
+  {
+    "id": "large_N100000_M2000_B9000",
+    "description": "Real-world sim: 100000 SKU, 2000 sellers (size 100-5000), mixed overlap. Basket: 9000",
+    "basket_size": 9000,
+    "products": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/products.json",
+    "companies": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/companies.json",
+    "caps": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/caps.json",
+    "basket": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/basket_9000.json",
+    "stochastic_runs": 50,
+    "deterministic_runs": 1,
+    "time_limit_ms": 180000
+  },
+  {
+    "id": "large_N100000_M2000_B10000",
+    "description": "Real-world sim: 100000 SKU, 2000 sellers (size 100-5000), mixed overlap. Basket: 10000",
+    "basket_size": 10000,
+    "products": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/products.json",
+    "companies": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/companies.json",
+    "caps": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/caps.json",
+    "basket": "/mnt/d/ДИПЛОМ/BSP/lib/python_generator/data_large_scale/basket_10000.json",
+    "stochastic_runs": 50,
+    "deterministic_runs": 1,
+    "time_limit_ms": 180000
+  }
+]

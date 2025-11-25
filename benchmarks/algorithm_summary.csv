@@ -1,0 +1,7 @@
+Rank,Algorithm,AvgCompanies,AvgTimeMS,OverallMin
+1,Adaptive_RW,576.66,15598.52,560
+2,Adaptive_Greedy,576.7,14977.06,562
+3,Static_Random_Greedy,583.38,22013.5,569
+4,Static_Smallest_RW,584.0,10469.04,576
+5,Static_Smallest_Greedy,588.8,10693.64,582
+6,Static_Random_RW,589.3,22418.2,574

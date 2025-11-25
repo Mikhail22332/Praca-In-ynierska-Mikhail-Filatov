@@ -1,0 +1,51 @@
+[
+  {
+    "id": "case_20",
+    "basket_size": 20,
+    "basket_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/case_20/basket.json",
+    "caps_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/base/catalog.json",
+    "run_exact": true
+  },
+  {
+    "id": "case_30",
+    "basket_size": 30,
+    "basket_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/case_30/basket.json",
+    "caps_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/base/catalog.json",
+    "run_exact": true
+  },
+  {
+    "id": "case_40",
+    "basket_size": 40,
+    "basket_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/case_40/basket.json",
+    "caps_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/base/catalog.json",
+    "run_exact": true
+  },
+  {
+    "id": "case_50",
+    "basket_size": 50,
+    "basket_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/case_50/basket.json",
+    "caps_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/base/catalog.json",
+    "run_exact": true
+  },
+  {
+    "id": "case_60",
+    "basket_size": 60,
+    "basket_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/case_60/basket.json",
+    "caps_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/base/catalog.json",
+    "run_exact": true
+  },
+  {
+    "id": "case_70",
+    "basket_size": 70,
+    "basket_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/case_70/basket.json",
+    "caps_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/base/catalog.json",
+    "run_exact": true
+  },
+  {
+    "id": "case_80",
+    "basket_size": 80,
+    "basket_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/case_80/basket.json",
+    "caps_path": "/mnt/d/\u0414\u0418\u041f\u041b\u041e\u041c/BSP/data_experiments_v2/base/catalog.json",
+    "run_exact": true
+  }
+]

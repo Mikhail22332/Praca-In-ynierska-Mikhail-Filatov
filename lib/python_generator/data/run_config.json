@@ -1,0 +1,44 @@
+[
+  {
+    "label": "easy",
+    "basket": "data/easy/basket.json",
+    "caps": "data/easy/catalog.json",
+    "allow_exact": true
+  },
+  {
+    "label": "medium",
+    "basket": "data/medium/basket.json",
+    "caps": "data/medium/catalog.json",
+    "allow_exact": true
+  },
+  {
+    "label": "hard",
+    "basket": "data/hard/basket.json",
+    "caps": "data/hard/catalog.json",
+    "allow_exact": true
+  },
+  {
+    "label": "exact_light",
+    "basket": "data/exact_light/basket.json",
+    "caps": "data/exact_light/catalog.json",
+    "allow_exact": true
+  },
+  {
+    "label": "exact_mid",
+    "basket": "data/exact_mid/basket.json",
+    "caps": "data/exact_mid/catalog.json",
+    "allow_exact": true
+  },
+  {
+    "label": "exact_heavy",
+    "basket": "data/exact_heavy/basket.json",
+    "caps": "data/exact_heavy/catalog.json",
+    "allow_exact": true
+  },
+  {
+    "label": "exact_hard",
+    "basket": "data/exact_hard/basket.json",
+    "caps": "data/exact_hard/catalog.json",
+    "allow_exact": true
+  }
+]
