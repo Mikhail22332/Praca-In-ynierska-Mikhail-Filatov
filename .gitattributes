@@ -1,0 +1,1 @@
+lib/python_generator/data_large_scale/caps.json filter=lfs diff=lfs merge=lfs -text
